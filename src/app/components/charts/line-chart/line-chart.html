@@ -1,0 +1,36 @@
+<div class="card p-3 shadow-sm line-card">
+
+  <!-- Tabs -->
+  <div class="tabs">
+    <span
+      class="tab"
+      [class.active]="activeTab === 'users'"
+      (click)="switchTab('users')">
+      Total Users
+    </span>
+
+    <span
+      class="tab"
+      [class.active]="activeTab === 'projects'"
+      (click)="switchTab('projects')">
+      Total Projects
+    </span>
+
+    <span
+      class="tab"
+      [class.active]="activeTab === 'status'"
+      (click)="switchTab('status')">
+      Operating Status
+    </span>
+
+    <span class="divider"></span>
+
+    <span class="legend-dot"></span> This year
+    <span class="legend-dot dashed"></span> Last year
+  </div>
+
+  <div class="chart-wrapper">
+    <canvas id="lineChart"></canvas>
+  </div>
+
+</div>

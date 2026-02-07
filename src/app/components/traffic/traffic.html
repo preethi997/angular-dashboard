@@ -1,0 +1,16 @@
+<div class="card p-3 shadow-sm traffic-card">
+
+  <h6 class="title">Traffic by Website</h6>
+
+  <div class="traffic-item" *ngFor="let item of trafficList">
+    <span class="name">{{ item.name }}</span>
+
+    <div class="bar">
+      <span
+        class="fill"
+        [style.width.%]="item.value">
+      </span>
+    </div>
+  </div>
+
+</div>

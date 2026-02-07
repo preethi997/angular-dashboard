@@ -1,0 +1,57 @@
+.spending-card {
+  border-radius: 12px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h6 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.header small {
+  color: #999;
+}
+
+.menu {
+  cursor: pointer;
+}
+
+.donut-container {
+  height: 220px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.legend {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  font-size: 12px;
+  margin-top: 10px;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 6px;
+}
+
+.blue { background: #3399ff; }
+.green { background: #4cd964; }
+.orange { background: #ff9f43; }
+.gray { background: #e5e5e5; }
+
+.footer {
+  text-align: center;
+  padding-top: 12px;
+  font-size: 13px;
+  cursor: pointer;
+}

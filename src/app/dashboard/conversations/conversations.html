@@ -1,0 +1,24 @@
+<div class="card p-3 shadow-sm chat-card">
+
+  <div class="header">
+    <h6>Recent Conversations</h6>
+    <span>⋯</span>
+  </div>
+
+  <div class="chat-body">
+    <div
+      class="chat"
+      *ngFor="let chat of chats"
+      [ngClass]="chat.type"
+    >
+      <p>{{ chat.message }}</p>
+      <small>{{ chat.time }}</small>
+    </div>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" placeholder="Enter your text" />
+    <button>Send</button>
+  </div>
+
+</div>

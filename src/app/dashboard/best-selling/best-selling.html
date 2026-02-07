@@ -1,0 +1,40 @@
+<div class="card p-3 shadow-sm best-selling" (mouseenter)="pauseAutoSlide()" (mouseleave)="resumeAutoSlide()">
+
+  <div class="header">
+    <h6>10 Best Selling Product</h6>
+    <div class="arrows">
+      <span class="arrow-btn" (click)="prevSlide()">
+        <span class="material-icons-outlined">chevron_left</span>
+      </span>
+      <span class="arrow-btn" (click)="nextSlide()">
+        <span class="material-icons-outlined">chevron_right</span>
+      </span>
+    </div>
+  </div>
+
+  <div class="product-row">
+
+    <div class="product-card" *ngFor="let p of visibleProducts">
+
+      <div class="image-box">
+        <span class="sale" *ngIf="p.sale">SALE</span>
+      </div>
+
+      <p class="name">{{ p.name }}</p>
+
+      <div class="price">
+        <span class="old">\${{ p.oldPrice }}</span>
+        <span class="new">\${{ p.price }}</span>
+      </div>
+
+      <div class="stars">
+        <span *ngFor="let s of [1,2,3,4,5]">
+          ⭐
+        </span>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

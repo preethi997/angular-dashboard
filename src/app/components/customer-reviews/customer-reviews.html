@@ -1,0 +1,26 @@
+<div class="card p-3 shadow-sm review-card">
+
+  <div class="card-header">
+    <div>
+      <h6>Customer Reviews</h6>
+      <small>Messages</small>
+    </div>
+    <span class="menu">⋯</span>
+  </div>
+
+  <div class="reviews-list">
+    <div class="review" *ngFor="let r of reviews">
+      <div class="top">
+        <strong>{{ r.name }}</strong>
+        <span class="time">{{ r.time }}</span>
+        <span class="rating">{{ r.rating }}/5 ⭐</span>
+      </div>
+      <p>{{ r.comment }}</p>
+    </div>
+  </div>
+
+  <div class="footer">
+    SEE ALL REVIEWS →
+  </div>
+
+</div>

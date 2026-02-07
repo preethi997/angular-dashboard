@@ -1,0 +1,80 @@
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- Sidebar -->
+    <div class="col-md-3 col-lg-2 bg-light vh-100">
+      <app-sidebar></app-sidebar>
+    </div>
+
+    <!-- Main Content -->
+    <div class="col-md-9 col-lg-10 p-4">
+
+      <!-- Header -->
+      <app-header></app-header>
+
+      <!-- Stats Cards -->
+      <app-stats-cards class="mt-4"></app-stats-cards>
+
+      <!-- Line chart + Traffic -->
+      <div class="row mt-4">
+        <div class="col-lg-8">
+          <app-line-chart></app-line-chart>
+        </div>
+
+        <div class="col-lg-4">
+          <app-traffic></app-traffic>
+        </div>
+      </div>
+
+      <!-- Customer reviews + Donut -->
+      <div class="row mt-4">
+        <div class="col-lg-6">
+          <app-customer-reviews></app-customer-reviews>
+        </div>
+
+        <div class="col-lg-6">
+          <app-donut-chart></app-donut-chart>
+        </div>
+      </div>
+
+      <!-- Tasks + Conversations -->
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <app-tasks></app-tasks>
+        </div>
+
+        <div class="col-md-6">
+          <app-conversations></app-conversations>
+        </div>
+      </div>
+
+      <!-- Best Selling Products -->
+      <div class="row mt-4">
+        <div class="col-12">
+          <app-best-selling></app-best-selling>
+        </div>
+      </div>
+      <div class="row mt-4">
+  <div class="col-12">
+    <app-products></app-products>
+  </div>
+</div>
+
+
+    </div>
+  </div>
+
+  <!-- Right Notification Panel -->
+  <div class="right-panel" [class.open]="showNotifications">
+    <div class="panel-header">
+      <h6>Activity</h6>
+      <button class="close-btn" (click)="toggleNotificationsPanel()">
+        <span class="material-icons-outlined">close</span>
+      </button>
+    </div>
+    <app-notifications></app-notifications>
+  </div>
+
+  <!-- Overlay -->
+  <div class="panel-overlay" *ngIf="showNotifications" (click)="toggleNotificationsPanel()"></div>
+</div>

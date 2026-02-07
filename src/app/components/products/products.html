@@ -1,0 +1,40 @@
+<div class="card p-3 shadow-sm product-card">
+
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h6 class="mb-0">Products</h6>
+    <span class="dots">•••</span>
+  </div>
+
+  <!-- TABLE SCROLL AREA -->
+  <div class="product-table-scroll">
+    <table class="table align-middle mb-0">
+      <thead>
+        <tr>
+          <th>Info</th>
+          <th>Date</th>
+          <th>Amount</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let product of products; let i = index" [class.alt-row]="i % 2 !== 0">
+          <td>
+            <div class="d-flex align-items-center gap-2">
+              <div class="avatar">{{ product.avatar }}</div>
+              {{ product.name }}
+            </div>
+          </td>
+          <td>{{ product.date }}</td>
+          <td>{{ product.amount }}</td>
+          <td>
+            <span class="status" [ngClass]="getStatusClass(product.status)">
+              {{ product.status }}
+            </span>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>

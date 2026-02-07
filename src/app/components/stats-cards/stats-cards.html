@@ -1,0 +1,40 @@
+<div class="row g-4">
+
+  <div class="col-md-3" *ngFor="let stat of statsList">
+    <div class="card custom-card">
+
+      <!-- Icon (only for first two cards) -->
+      <div *ngIf="stat.icon" class="icon-box">
+        {{ stat.icon }}
+      </div>
+
+      <h3>
+        {{ stat.value }}
+        <span
+          class="change"
+          [ngClass]="stat.type === 'up' ? 'up' : 'down'">
+          {{ stat.change }}
+        </span>
+      </h3>
+
+      <p class="title">{{ stat.title }}</p>
+
+      <!-- Period badge -->
+      <span *ngIf="stat.period" class="badge">
+        {{ stat.period }}
+      </span>
+
+      <!-- Bars (profit card) -->
+      <div *ngIf="stat.title === 'Total Profit'" class="bars">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <!-- Circle (growth card) -->
+      <div *ngIf="stat.title === 'Total Growth'" class="circle">
+        12%
+      </div>
+
+    </div>
+  </div>
+
+</div>

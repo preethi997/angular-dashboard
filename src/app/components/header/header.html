@@ -1,0 +1,31 @@
+<div class="header">
+  <!-- Left -->
+  <div class="left">
+    <span class="material-icons-outlined">star_border</span>
+    <span>Dashboards</span>
+    <span>/</span>
+    <span><b>Default</b></span>
+  </div>
+
+  <!-- Center Search -->
+  <div class="search-bar">
+    <span class="material-icons-outlined search-icon">search</span>
+    <input type="text" placeholder="Search..." />
+  </div>
+
+  <!-- Right -->
+  <div class="right">
+    <span class="material-icons-outlined icon">history</span>
+    <span class="material-icons-outlined icon">notifications_none</span>
+
+    <!-- GRID ICON -->
+    <span
+      class="material-icons-outlined icon"
+      (click)="toggleNotifications()"
+    >
+      grid_view
+    </span>
+
+    <div class="avatar">P</div>
+  </div>
+</div>

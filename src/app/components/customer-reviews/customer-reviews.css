@@ -1,0 +1,66 @@
+.review-card {
+  border-radius: 12px;
+  height: 100%;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h6 {
+  margin: 0;
+  font-weight: 600;
+}
+
+.card-header small {
+  color: #999;
+}
+
+.menu {
+  cursor: pointer;
+}
+
+.reviews-list {
+  max-height: 260px;
+  overflow-y: auto;
+  margin-top: 10px;
+}
+
+.review {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.review:last-child {
+  border-bottom: none;
+}
+
+.top {
+  display: flex;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.time {
+  color: #aaa;
+}
+
+.rating {
+  margin-left: auto;
+  color: #f5a623;
+}
+
+.review p {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0 0;
+}
+
+.footer {
+  text-align: center;
+  padding-top: 12px;
+  font-size: 13px;
+  cursor: pointer;
+}

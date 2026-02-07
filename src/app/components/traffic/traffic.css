@@ -1,0 +1,35 @@
+.traffic-card {
+  border-radius: 12px;
+}
+
+.title {
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.traffic-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.name {
+  width: 90px;
+  font-size: 13px;
+  color: #333;
+}
+
+.bar {
+  flex: 1;
+  height: 4px;
+  background: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  background: #111;
+  border-radius: 10px;
+}

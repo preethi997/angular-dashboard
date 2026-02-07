@@ -1,0 +1,19 @@
+<div class="card shadow-sm">
+  <div class="card-body">
+
+    <h5 class="card-title">Recent Activity</h5>
+
+    <ul class="list-group list-group-flush">
+
+      <li
+        class="list-group-item d-flex justify-content-between"
+        *ngFor="let item of activities"
+      >
+        <span>{{ item.text }}123344</span>
+        <small class="text-muted">{{ item.time }}</small>
+      </li>
+
+    </ul>
+
+  </div>
+</div>

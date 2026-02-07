@@ -1,0 +1,98 @@
+<div class="sidebar p-3">
+
+  <!-- Profile -->
+  <div class="profile mb-4">
+    <div class="avatar">👤</div>
+    <div>
+      <h6 class="mb-0">ByeWind</h6>
+    </div>
+  </div>
+
+  <!-- Overview & Projects (in Favorites) -->
+  <div class="section">
+    <p class="section-title">Favorites</p>
+    <ul>
+      <li>
+        <a routerLink="/dashboard" routerLinkActive="active">
+          <span class="icon">⭐</span> Overview
+        </a>
+      </li>
+      <li>
+        <a routerLink="/projects">
+          <span class="icon">📁</span> Projects
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Dashboards -->
+  <div class="section">
+    <p class="section-title">Dashboards</p>
+    <ul>
+      <li>
+        <a routerLink="/documents" routerLinkActive="active">
+          <span class="icon">📊</span> Overview
+        </a>
+      </li>
+      <li>
+        <a routerLink="/ecommerce">
+          <span class="icon">🛒</span> eCommerce
+        </a>
+      </li>
+      <li>
+        <a routerLink="/online-courses">
+          <span class="icon">🎓</span> Online Courses
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Pages -->
+  <div class="section">
+    <p class="section-title">Pages</p>
+    <ul>
+      <!-- User Profile with Nested Sidebar -->
+      <li>
+        <button (click)="toggleExpand('user-profile')" class="user-profile-link" [class.expanded]="expandedItems['user-profile']">
+          <span class="icon">👤</span>
+          <span>User Profile</span>
+          <span class="chevron">▼</span>
+        </button>
+        <ul *ngIf="expandedItems['user-profile']" class="nested-sidebar">
+          <li><a routerLink="/dashboard" routerLinkActive="active"><span class="overview-icon">🔵</span> Overview</a></li>
+          <li><a routerLink="/projects"><span class="dot">•</span> Projects</a></li>
+          <li><a routerLink="/campaigns"><span class="dot">•</span> Campaigns</a></li>
+          <li><a routerLink="/documents"><span class="dot">•</span> Documents</a></li>
+          <li><a routerLink="/followers"><span class="dot">•</span> Followers</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a routerLink="/account">
+          <span class="icon">⚙️</span>
+          <span>Account</span>
+        </a>
+      </li>
+
+      <li>
+        <a routerLink="/blog">
+          <span class="icon">📰</span> Blog
+        </a>
+      </li>
+
+      <li>
+        <a routerLink="/corporate">
+          <span class="icon">🏢</span>
+          <span>Corporate</span>
+        </a>
+      </li>
+
+      <li>
+        <a routerLink="/social">
+          <span class="icon">💬</span> Social
+        </a>
+      </li>
+    </ul>
+  </div>
+
+</div>

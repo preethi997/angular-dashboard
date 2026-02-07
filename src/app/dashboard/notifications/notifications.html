@@ -1,0 +1,31 @@
+<div class="right-panel-content">
+  <!-- Notifications Section -->
+  <div class="panel-section">
+    <h6 class="section-title">Notifications</h6>
+    
+    <div class="notification-item" *ngFor="let item of notifications">
+      <div class="icon-circle" [ngClass]="item.color">
+        {{ item.icon }}
+      </div>
+      <div class="content">
+        <p class="text">{{ item.text }}</p>
+        <small class="time">{{ item.time }}</small>
+      </div>
+    </div>
+  </div>
+
+  <!-- Activities Section -->
+  <div class="panel-section">
+    <h6 class="section-title">Activities</h6>
+    
+    <div class="activity-item" *ngFor="let activity of activities">
+      <div class="avatar">
+        {{ activity.avatar }}
+      </div>
+      <div class="content">
+        <p class="text">{{ activity.text }}</p>
+        <small class="time">{{ activity.time }}</small>
+      </div>
+    </div>
+  </div>
+</div>
